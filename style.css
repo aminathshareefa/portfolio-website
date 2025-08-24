@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+#home {
+  background: linear-gradient(to right, #007bff, #6610f2);
+}
+
+.card {
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+/* Text logo */
+.logo-as{
+  font-family: "Courier New", ui-monospace, monospace;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: .2rem .55rem;
+  border: 2px solid #fff;   /* looks good on navbar-dark */
+  border-radius: .6rem;
+  line-height: 1;
+  font-size: 1rem;
+  color: #fff;
+}
+
+/* Ensure brand text is readable on dark navbar */
+.navbar.navbar-dark .brand-text{ color:#fff; }
+
+/* Tweak size on larger screens */
+@media (min-width: 992px){
+  .logo-as{ font-size: 1.1rem; }
+}
